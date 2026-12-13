@@ -5,10 +5,19 @@
   <id>https://merhart.com/feed.xml</id>
   <link href="https://merhart.com/" />
   <link href="https://merhart.com/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-09-19T11:17:40Z</updated>
+  <updated>2026-12-13T14:09:00Z</updated>
   <author>
     <name>Mer Hart</name>
   </author>
+
+  <entry>
+    <title>Dlouhá noc</title>
+    <id>https://merhart.com/stories/dlouha-noc.html</id>
+    <link href="https://merhart.com/stories/dlouha-noc.html" />
+    <published>2026-12-13T14:09:00Z</published>
+    <updated>2026-12-13T14:09:00Z</updated>
+    <summary>Poklidné ráno mladého faráře Ondřeje naruší příchod neznámého kněze. Ten k jeho překvapení tvrdí, že sedí na jeho židli.</summary>
+  </entry>
 
   <entry>
     <title>Černá třešeň</title>
